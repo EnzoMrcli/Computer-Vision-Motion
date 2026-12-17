@@ -1,17 +1,17 @@
-# 🦾 Mesurer le mouvement humain
+# 🦾 Measuring Human Motion
 
-**Alternance · Python · OpenCV · Biomécanique**
+**Engineering Apprenticeship · Python · OpenCV · Biomechanics**
 
-Comment exploiter des images de mouvement pour étudier les performances d’un exosquelette ?
+How can motion footage be used to study exoskeleton performance?
 
-## Ma contribution
+## My Contribution
 
-J’ai travaillé sur des algorithmes de suivi du mouvement ainsi que sur la prédiction et la correction d’angles pour l’analyse biomécanique.
+I worked on motion-tracking algorithms and on predicting and correcting joint angles for biomechanical analysis.
 
-## Exemple pédagogique
+## Illustrative Example
 
-Lorsqu’une personne plie le bras, la position du poignet seule ne décrit pas le geste. Suivre l’évolution de l’angle du coude permet d’étudier la flexion au fil du temps. Cet exemple est indépendant des essais réalisés en entreprise.
+When someone bends their arm, the wrist position alone does not describe the motion. Tracking the elbow angle over time makes it possible to analyze the flexion. This example is separate from tests performed at work.
 
 ---
 
-[Enzo Marcelli](https://github.com/EnzoMrcli) · Présentation sans code source ni données internes.
+[Enzo Marcelli](https://github.com/EnzoMrcli) · Project overview with no source code or internal data.
